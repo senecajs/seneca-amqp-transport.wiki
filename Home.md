@@ -1,1 +1,1 @@
-Welcome to the seneca-amqp-transport wiki!
+This is the `seneca-amqp-transport` wiki page.
